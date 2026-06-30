@@ -1,6 +1,6 @@
 name: device_storage
 description: " A lightweight, clean wrapper around flutter_secure_storage for quick key-value handling"
-version: 1.0.0
+version: 1.0.1
 homepage: https://github.com/ElktrumElk/device-storage
 
 environment:
